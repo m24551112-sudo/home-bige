@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>يداً بيد - الصفحة الرئيسية</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+:root{
+    --dark-green:#1f3d1f;
+    --creamy-bg:#f5efe6;
+    --white:#ffffff;
+    --transition:all 0.3s ease;
+}
+
+body{
+    margin:0;
+    font-family:"Tahoma", sans-serif;
+    background:var(--creamy-bg);
+    color:var(--dark-green);
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:20px 40px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+    border-bottom:2px solid var(--dark-green);
+    margin-bottom:20px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+.nav-links i{
+    font-size:22px;
+    cursor:pointer;
+    transition:var(--transition);
+}
+
+.search-section{
+    display:flex;
+    align-items:center;
+    background:var(--white);
+    border:2px solid var(--dark-green);
+    border-radius:50px;
+    padding:12px 25px;
+    margin:20px 0;
+}
+
+.search-section input{
+    flex:1;
+    border:none;
+    outline:none;
+    background:transparent;
+    font-size:16px;
+}
+
+.categories{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    margin-bottom:40px;
+    flex-wrap:wrap;
+}
+
+.categories button{
+    background:var(--dark-green);
+    color:var(--white);
+    border:none;
+    padding:10px 22px;
+    border-radius:25px;
+    cursor:pointer;
+}
+
+.categories button.active{
+    background:#d8cfc3;
+    color:var(--dark-green);
+    font-weight:bold;
+}
+
+.products-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.card{
+    background:var(--white);
+    border:2.5px solid var(--dark-green);
+    display:flex;
+    flex-direction:column;
+    transition:var(--transition);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.img-container{
+    height:350px;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#fff;
+}
+
+.img-container img{
+    max-width:100%;
+    max-height:100%;
+    object-fit:contain;
+}
+
+.card-footer{
+    background:var(--creamy-bg);
+    border-top:2.5px solid var(--dark-green);
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.card-footer p{
+    margin:0;
+    font-weight:bold;
+}
+
+.add-btn{
+    background:transparent;
+    border:2px solid var(--dark-green);
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<div class="nav-links">
+    <i class="fa-solid fa-house" title="الرئيسية"></i>
+    <i class="fa-solid fa-heart" title="المفضلة"></i>
+    <i class="fa-solid fa-bell" title="التنبيهات"></i>
+
+    <i class="fa-solid fa-circle-user"
+       style="border:2px solid var(--dark-green);
+       border-radius:50%;
+       padding:8px;
+       font-size:22px;"
+       title="حسابي">
+    </i>
+</div>
+
+<div class="logo-container">
+    <img src="logo.png.jpeg"
+         alt="شعار يداً بيد"
+         style="height:90px; width:auto;">
+</div>
+
+</header>
+
+<div class="search-section">
+    <input type="text" placeholder="ابحث عن قطعة فريدة..">
+    <i class="fa-solid fa-magnifying-glass"></i>
+</div>
+
+<div class="categories">
+    <button class="active">الكل</button>
+    <button>نسائي</button>
+    <button>أطفال</button>
+    <button>حقائب</button>
+    <button>رجال</button>
+    <button>المضاف حديثاً</button>
+    <button>أحزمة</button>
+</div>
+
+<main class="products-grid">
+
+<div class="card">
+    <div class="img-container">
+        <img src="yellow-dress.jpg" alt="فستان أصفر">
+    </div>
+
+    <div class="card-footer">
+        <p>فستان أصفر</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="img-container">
+        <img src="pyjama.jpg.jpeg" alt="بدلة نوم">
+    </div>
+
+    <div class="card-footer">
+        <p>بدلة نوم</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="img-container">
+        <img src="white-dress.jpg.jpeg" alt="فستان أبيض">
+    </div>
+
+    <div class="card-footer">
+        <p>فستان أبيض</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="img-container">
+        <img src="belt.jpg.jpeg" alt="حزام">
+    </div>
+
+    <div class="card-footer">
+        <p>حزام بني</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="img-container">
+        <img src="shoes.jpg.jpeg" alt="حذاء">
+    </div>
+
+    <div class="card-footer">
+        <p>حذاء أسود</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+<div class="card">
+    <div class="img-container">
+        <img src="bag.jpg.jpeg" alt="حقيبة">
+    </div>
+
+    <div class="card-footer">
+        <p>حقيبة يد</p>
+        <button class="add-btn">+</button>
+    </div>
+</div>
+
+</main>
+
+</div>
+
+</body>
+</html>
